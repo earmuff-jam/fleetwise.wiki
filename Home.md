@@ -15,6 +15,10 @@ As our clients add assets to their portfolio, keeping tabs on each and every one
 
 Currently, FleetWise uses Docker for Infrastructure as a Service platform. A couple of niche technologies used are Postgresql 15 for storing information, MinIO for Object Storage and File Transfer Solution, Go Programming Language to handle communication between the web application and database application and React 17+ for all frontend related services. Since our customer portfolio are built with various devices in mind, we use client side browser rendering to support all communications between client and the service itself.
 
+### Research and Spikes
+
+Since couple of topics would sway our developers away from the main directives of the application, we realized that writing spikes and doing some research would be the best alternative so that our application can retain its initial momentum and still be productive to yield results. All Spikes are written under - https://www.notion.so/FleetWise-Research-and-Spikes-178a2682631380c0a668cc46d5965d10 ( You might need developer access to view the spikes ).
+
 
 
  
