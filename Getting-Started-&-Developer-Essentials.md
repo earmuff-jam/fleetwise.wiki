@@ -108,7 +108,7 @@ sudo apt install yarn
 1. For a first time run, you need to install `vite`. Navigate to the folder with `cd /frontend` and run command `yarn`. You can also use the command `make runClient`. 
 
 ## Docker
-Installing docker steps is located in docker_guide.md
+Installing docker steps is located in [docker essentials](https://github.com/earmuff-jam/FleetWise/wiki/Docker-Essentials)
 
 
 # How to build application
