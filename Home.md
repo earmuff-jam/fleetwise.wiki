@@ -17,7 +17,7 @@ Currently, FleetWise uses Docker for Infrastructure as a Service platform. A cou
 
 ### Research and Spikes
 
-Since couple of topics would sway our developers away from the main directives of the application, we realized that writing spikes and doing some research would be the best alternative so that our application can retain its initial momentum and still be productive to yield results. All Spikes are written under - https://www.notion.so/FleetWise-Research-and-Spikes-178a2682631380c0a668cc46d5965d10 ( You might need developer access to view the spikes ).
+Since couple of topics would sway our developers away from the main directives of the application, we realized that writing spikes and doing some research would be the best alternative so that our application can retain its initial momentum and still be productive to yield results. All Spikes are written under - https://www.notion.so/FleetWise-Home-178a268263138006a937d8a8f532c737 ( You might need developer access to view the spikes ).
 
 
 
