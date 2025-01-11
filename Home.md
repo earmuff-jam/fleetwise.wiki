@@ -10,3 +10,11 @@ FleetWise is designed to create a common operating platform for all of our clien
 ### What problems does FleetWise solve?
 
 As our clients add assets to their portfolio, keeping tabs on each and every one of them would be a daunting task. FleetWise is designed to alleviate such problem. FleetWise also allows for sharing assets between clients and allows for custom reports to be built based on the movements of assets within the application. Want to see how much assets are laying around since the start of the year? Look no further since FleetWise can crunch those numbers and provide you with a detailed report in a jiffy.
+
+### What tools and technology stack does FleetWise use?
+
+Currently, FleetWise uses Docker for Infrastructure as a Service platform. A couple of niche technologies used are Postgresql 15 for storing information, MinIO for Object Storage and File Transfer Solution, Go Programming Language to handle communication between the web application and database application and React 17+ for all frontend related services. Since our customer portfolio are built with various devices in mind, we use client side browser rendering to support all communications between client and the service itself.
+
+
+
+ 
